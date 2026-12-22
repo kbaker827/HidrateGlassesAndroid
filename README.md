@@ -1,5 +1,7 @@
 # HidrateGlasses Android
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 An Android app that connects to HidrateSpark smart water bottles via BLE, syncs with the HidrateSpark
 cloud API, and pushes a live hydration HUD to Rokid CXR-M glasses (e.g. Rokid Max / Max Pro).
 
